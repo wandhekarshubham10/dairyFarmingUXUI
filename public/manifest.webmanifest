@@ -1,0 +1,17 @@
+{
+  "name": "Dairy Farm Management",
+  "short_name": "DairyFarm",
+  "description": "Dairy farm operations management for your team.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#176b45",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
